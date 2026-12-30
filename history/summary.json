@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/qasrelmemez.com.ico",
     "slug": "qasrelmemez",
     "status": "up",
-    "uptime": "95.40%",
+    "uptime": "95.41%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 340,
-    "timeDay": 164,
-    "timeWeek": 291,
-    "timeMonth": 316,
-    "timeYear": 362,
+    "timeDay": 398,
+    "timeWeek": 316,
+    "timeMonth": 314,
+    "timeYear": 363,
     "dailyMinutesDown": {}
   }
 ]
